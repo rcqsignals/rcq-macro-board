@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "timeET": "13:00",
-  "release": "H.6 Money Stock",
-  "period": "Oct 2026",
-  "moves": "M2 money supply",
-  "agency": "Federal Reserve",
-  "impact": "med",
-  "status": "Scheduled"
- },
- {
   "date": "2026-11-25",
   "timeET": "08:30",
   "release": "GDP, second estimate",
@@ -218,6 +208,16 @@
   "agency": "Census",
   "impact": "med",
   "status": "Scheduled"
+ },
+ {
+  "date": "2027-01-26",
+  "timeET": "13:00",
+  "release": "H.6 Money Stock",
+  "period": "Dec 2026",
+  "moves": "M2 money supply",
+  "agency": "Federal Reserve",
+  "impact": "med",
+  "status": "Estimated"
  },
  {
   "date": "2027-01-27",

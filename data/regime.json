@@ -1,7 +1,7 @@
 [
  {
   "pillar": "Cost of capital",
-  "read": "High, hikes priced",
+  "read": "High, rising",
   "tone": "bad"
  },
  {
@@ -26,8 +26,8 @@
  },
  {
   "pillar": "Credit",
-  "read": "Wide, volatile",
-  "tone": "bad"
+  "read": "Wide, easing",
+  "tone": "warn"
  },
  {
   "pillar": "Dollar",
@@ -41,7 +41,7 @@
  },
  {
   "pillar": "Energy",
-  "read": "Off highs, firming",
-  "tone": "neutral"
+  "read": "Rebounding, risky",
+  "tone": "warn"
  }
 ]
