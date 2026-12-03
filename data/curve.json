@@ -17,14 +17,14 @@
  },
  {
   "tenor": "2Y",
-  "yield_pct": 4.74
+  "yield_pct": 4.87
  },
  {
   "tenor": "10Y",
-  "yield_pct": 4.93
+  "yield_pct": 5.08
  },
  {
   "tenor": "30Y",
-  "yield_pct": 5.31
+  "yield_pct": 5.42
  }
 ]
