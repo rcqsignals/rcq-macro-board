@@ -7,7 +7,7 @@
   "period": "Target range",
   "asOf": "Oct 28, 2026",
   "source": "FOMC statement",
-  "next": "Dec 9 FOMC (25 bp hike ~90% priced pre-jobs; ~9% odds of 50 bp)",
+  "next": "Dec 9 FOMC (25 bp hike ~97% on Kalshi after Nov jobs)",
   "category": "rates",
   "value": {
    "lower": 3.75,
@@ -53,73 +53,73 @@
  },
  {
   "id": "ust2y",
-  "display": "4.86%",
-  "change": "▼ 1 bp vs Dec 2 · ▲ 30 bp vs Oct 30 · ▲ 139 bp YTD",
+  "display": "4.79%",
+  "change": "▼ 7 bp vs Dec 3 · ▲ 23 bp vs Oct 30 · ▲ 132 bp YTD",
   "tone": "warn",
   "period": "Market close",
-  "asOf": "Dec 3, 2026",
+  "asOf": "Dec 4, 2026",
   "source": "Market close (market reports); Treasury par pending",
   "next": "",
   "category": "rates",
-  "value": 4.86,
+  "value": 4.79,
   "unit": "pct",
-  "prior": 4.87,
-  "prior_label": "Dec 2 2026",
+  "prior": 4.86,
+  "prior_label": "Dec 3 2026",
   "changes": [
    {
-    "vs": "since_2026-12-02",
-    "value": -0.01,
+    "vs": "since_2026-12-03",
+    "value": -0.07,
     "unit": "pct_pt"
    },
    {
     "vs": "since_2026-10-30",
-    "value": 0.3,
+    "value": 0.23,
     "unit": "pct_pt"
    },
    {
     "vs": "ytd",
-    "value": 1.39,
+    "value": 1.32,
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-03",
-  "period_code": "2026-12-03",
+  "as_of_date": "2026-12-04",
+  "period_code": "2026-12-04",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "ust10y",
-  "display": "5.08%",
-  "change": "Flat vs Dec 2 · 3rd close above 5% · ▲ 90 bp YTD",
+  "display": "5.01%",
+  "change": "▼ 7 bp vs Dec 3 on weak jobs · ▲ 83 bp YTD",
   "tone": "bad",
   "period": "Market close",
-  "asOf": "Dec 3, 2026",
+  "asOf": "Dec 4, 2026",
   "source": "Market close (market reports); Treasury par pending",
   "next": "",
   "category": "rates",
-  "value": 5.08,
+  "value": 5.01,
   "unit": "pct",
   "prior": 5.08,
-  "prior_label": "Dec 2 2026",
+  "prior_label": "Dec 3 2026",
   "changes": [
    {
-    "vs": "since_2026-12-02",
-    "value": 0.0,
+    "vs": "since_2026-12-03",
+    "value": -0.07,
     "unit": "pct_pt"
    },
    {
     "vs": "since_2026-10-30",
-    "value": 0.15,
+    "value": 0.08,
     "unit": "pct_pt"
    },
    {
     "vs": "ytd",
-    "value": 0.9,
+    "value": 0.83,
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-03",
-  "period_code": "2026-12-03",
+  "as_of_date": "2026-12-04",
+  "period_code": "2026-12-04",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
@@ -584,53 +584,53 @@
  },
  {
   "id": "wti",
-  "display": "$84.36",
-  "change": "▼ 3.0% Dec 3 (Jan) · profit-taking, US stocks build",
+  "display": "$83.15",
+  "change": "▼ 1.4% Dec 4 (Jan) · rising US supply",
   "tone": "warn",
   "period": "Front-month settle",
-  "asOf": "Dec 3, 2026",
+  "asOf": "Dec 4, 2026",
   "source": "NYMEX via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 84.36,
+  "value": 83.15,
   "unit": "usd_bbl",
-  "prior": 86.99,
-  "prior_label": "Dec 2 2026 (Jan contract)",
+  "prior": 84.36,
+  "prior_label": "Dec 3 2026 (Jan contract)",
   "changes": [
    {
-    "vs": "since_2026-12-02",
-    "value": -3.02,
+    "vs": "since_2026-12-03",
+    "value": -1.43,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-03",
-  "period_code": "2026-12-03",
+  "as_of_date": "2026-12-04",
+  "period_code": "2026-12-04",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
  {
   "id": "brent",
-  "display": "$92.94",
-  "change": "▼ 2.5% Dec 3 (Feb) · Hormuz risk still priced",
+  "display": "$91.63",
+  "change": "▼ 1.4% Dec 4 (Feb) · Hormuz risk still priced",
   "tone": "warn",
   "period": "Front-month",
-  "asOf": "Dec 3, 2026",
+  "asOf": "Dec 4, 2026",
   "source": "ICE via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 92.94,
+  "value": 91.63,
   "unit": "usd_bbl",
-  "prior": 95.33,
-  "prior_label": "Dec 2 2026 (Feb contract)",
+  "prior": 92.94,
+  "prior_label": "Dec 3 2026 (Feb contract)",
   "changes": [
    {
-    "vs": "since_2026-12-02",
-    "value": -2.51,
+    "vs": "since_2026-12-03",
+    "value": -1.41,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-03",
-  "period_code": "2026-12-03",
+  "as_of_date": "2026-12-04",
+  "period_code": "2026-12-04",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
