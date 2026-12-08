@@ -208,5 +208,15 @@
   "agency": "BEA",
   "impact": "high",
   "status": "Scheduled"
+ },
+ {
+  "date": "2027-01-28",
+  "timeET": "08:30",
+  "release": "Personal Income & Outlays",
+  "period": "Dec 2026",
+  "moves": "PCE headline, PCE core",
+  "agency": "BEA",
+  "impact": "high",
+  "status": "Estimated"
  }
 ]
