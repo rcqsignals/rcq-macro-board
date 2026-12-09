@@ -26,7 +26,7 @@
  },
  {
   "pillar": "Credit",
-  "read": "Wide, easing",
+  "read": "Wide, widening",
   "tone": "warn"
  },
  {
@@ -41,7 +41,7 @@
  },
  {
   "pillar": "Energy",
-  "read": "Easing, still risky",
+  "read": "Elevated, choppy",
   "tone": "warn"
  }
 ]

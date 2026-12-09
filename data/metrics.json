@@ -7,7 +7,7 @@
   "period": "Target range",
   "asOf": "Oct 28, 2026",
   "source": "FOMC statement",
-  "next": "Dec 9 FOMC (25 bp hike >94% priced, Dec 7)",
+  "next": "Dec 9 FOMC (25 bp hike ~95% priced, Dec 8)",
   "category": "rates",
   "value": {
    "lower": 3.75,
@@ -53,57 +53,57 @@
  },
  {
   "id": "ust2y",
-  "display": "4.79%",
-  "change": "Flat vs Dec 4 · ▲ 23 bp vs Oct 30 · ▲ 132 bp YTD",
+  "display": "4.83%",
+  "change": "▲ 4 bp vs Dec 7 · ▲ 27 bp vs Oct 30 · ▲ 136 bp YTD",
   "tone": "warn",
   "period": "Market close",
-  "asOf": "Dec 7, 2026",
+  "asOf": "Dec 8, 2026",
   "source": "Treasury par yield (via market reports)",
   "next": "",
   "category": "rates",
-  "value": 4.79,
+  "value": 4.83,
   "unit": "pct",
   "prior": 4.79,
-  "prior_label": "Dec 4 2026",
+  "prior_label": "Dec 7 2026",
   "changes": [
    {
-    "vs": "since_2026-12-04",
-    "value": 0.0,
+    "vs": "since_2026-12-07",
+    "value": 0.04,
     "unit": "pct_pt"
    },
    {
     "vs": "since_2026-10-30",
-    "value": 0.23,
+    "value": 0.27,
     "unit": "pct_pt"
    },
    {
     "vs": "ytd",
-    "value": 1.32,
+    "value": 1.36,
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-07",
-  "period_code": "2026-12-07",
+  "as_of_date": "2026-12-08",
+  "period_code": "2026-12-08",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "ust10y",
   "display": "5.01%",
-  "change": "Flat vs Dec 4 ahead of Fed · ▲ 83 bp YTD",
+  "change": "Flat vs Dec 7 · 10Y auction 4.977% · ▲ 83 bp YTD",
   "tone": "bad",
   "period": "Market close",
-  "asOf": "Dec 7, 2026",
+  "asOf": "Dec 8, 2026",
   "source": "Treasury par yield (via market reports)",
   "next": "",
   "category": "rates",
   "value": 5.01,
   "unit": "pct",
   "prior": 5.01,
-  "prior_label": "Dec 4 2026",
+  "prior_label": "Dec 7 2026",
   "changes": [
    {
-    "vs": "since_2026-12-04",
+    "vs": "since_2026-12-07",
     "value": 0.0,
     "unit": "pct_pt"
    },
@@ -118,44 +118,44 @@
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-07",
-  "period_code": "2026-12-07",
+  "as_of_date": "2026-12-08",
+  "period_code": "2026-12-08",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "ust30y",
-  "display": "5.42%",
-  "change": "Flat vs Dec 2 · ▲ 11 bp vs Nov 30 · ▲ 58 bp YTD",
+  "display": "5.38%",
+  "change": "▼ 4 bp vs Dec 3 · ▲ 7 bp vs Nov 30 · ▲ 54 bp YTD",
   "tone": "warn",
   "period": "Market close",
-  "asOf": "Dec 3, 2026",
-  "source": "Market close (market reports)",
+  "asOf": "Dec 8, 2026",
+  "source": "Treasury par yield (via market reports)",
   "next": "",
   "category": "rates",
-  "value": 5.42,
+  "value": 5.38,
   "unit": "pct",
   "prior": 5.42,
-  "prior_label": "Dec 2 2026",
+  "prior_label": "Dec 3 2026",
   "changes": [
    {
-    "vs": "since_2026-12-02",
-    "value": 0.0,
+    "vs": "since_2026-12-03",
+    "value": -0.04,
     "unit": "pct_pt"
    },
    {
     "vs": "since_2026-11-30",
-    "value": 0.11,
+    "value": 0.07,
     "unit": "pct_pt"
    },
    {
     "vs": "ytd",
-    "value": 0.58,
+    "value": 0.54,
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-03",
-  "period_code": "2026-12-03",
+  "as_of_date": "2026-12-08",
+  "period_code": "2026-12-08",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
@@ -393,32 +393,32 @@
  },
  {
   "id": "hyoas",
-  "display": "355 bp",
-  "change": "▲ 7 bp vs Dec 3 · ▼ 5 bp vs Nov 30",
+  "display": "363 bp",
+  "change": "▲ 8 bp vs Dec 4 · ▲ 3 bp vs Nov 30",
   "tone": "warn",
   "period": "HY option-adj. spread",
-  "asOf": "Dec 4, 2026",
+  "asOf": "Dec 7, 2026",
   "source": "ICE BofA via FRED",
   "next": "Daily",
   "category": "credit",
-  "value": 355,
+  "value": 363,
   "unit": "bp",
-  "prior": 348,
-  "prior_label": "Dec 3 2026",
+  "prior": 355,
+  "prior_label": "Dec 4 2026",
   "changes": [
    {
-    "vs": "since_2026-12-03",
-    "value": 7,
+    "vs": "since_2026-12-04",
+    "value": 8,
     "unit": "bp"
    },
    {
     "vs": "since_2026-11-30",
-    "value": -5,
+    "value": 3,
     "unit": "bp"
    }
   ],
-  "as_of_date": "2026-12-04",
-  "period_code": "2026-12-04",
+  "as_of_date": "2026-12-07",
+  "period_code": "2026-12-07",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
@@ -475,32 +475,32 @@
  },
  {
   "id": "dxy",
-  "display": "104.66",
-  "change": "▼ 0.27% Dec 7 · off Dec 4 21-month high",
+  "display": "104.74",
+  "change": "▲ 0.08% Dec 8 · near Dec 4 21-month high",
   "tone": "warn",
   "period": "ICE close",
-  "asOf": "Dec 7, 2026",
-  "source": "Late NY close (Reuters via market reports)",
+  "asOf": "Dec 8, 2026",
+  "source": "Late NY close (approx., market reports)",
   "next": "Daily",
   "category": "dollar",
-  "value": 104.66,
+  "value": 104.74,
   "unit": "index",
-  "prior": 105.04,
-  "prior_label": "Dec 3 2026",
+  "prior": 104.66,
+  "prior_label": "Dec 7 2026",
   "changes": [
    {
-    "vs": "since_2026-12-03",
-    "value": -0.36,
+    "vs": "since_2026-12-07",
+    "value": 0.08,
     "unit": "pct"
    },
    {
     "vs": "since_2026-11-03",
-    "value": 2.74,
+    "value": 2.82,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-07",
-  "period_code": "2026-12-07",
+  "as_of_date": "2026-12-08",
+  "period_code": "2026-12-08",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
@@ -584,79 +584,79 @@
  },
  {
   "id": "wti",
-  "display": "$81.59",
-  "change": "▼ 1.9% Dec 7 (Jan) · surplus fears outweigh Gulf risk",
+  "display": "$82.29",
+  "change": "▲ 0.9% Dec 8 (Jan) · snaps 3-day slide on Gulf risk",
   "tone": "warn",
   "period": "Front-month settle",
-  "asOf": "Dec 7, 2026",
+  "asOf": "Dec 8, 2026",
   "source": "NYMEX via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 81.59,
+  "value": 82.29,
   "unit": "usd_bbl",
-  "prior": 83.15,
-  "prior_label": "Dec 4 2026 (Jan contract)",
+  "prior": 81.59,
+  "prior_label": "Dec 7 2026 (Jan contract)",
   "changes": [
    {
-    "vs": "since_2026-12-04",
-    "value": -1.88,
+    "vs": "since_2026-12-07",
+    "value": 0.86,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-07",
-  "period_code": "2026-12-07",
+  "as_of_date": "2026-12-08",
+  "period_code": "2026-12-08",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
  {
   "id": "brent",
-  "display": "$89.89",
-  "change": "▼ 1.9% Dec 7 (Feb) · below $90 despite tanker attacks",
+  "display": "$90.75",
+  "change": "▲ 1.0% Dec 8 (Feb) · back above $90",
   "tone": "warn",
   "period": "Front-month",
-  "asOf": "Dec 7, 2026",
+  "asOf": "Dec 8, 2026",
   "source": "ICE via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 89.89,
+  "value": 90.75,
   "unit": "usd_bbl",
-  "prior": 91.63,
-  "prior_label": "Dec 4 2026 (Feb contract)",
+  "prior": 89.89,
+  "prior_label": "Dec 7 2026 (Feb contract)",
   "changes": [
    {
-    "vs": "since_2026-12-04",
-    "value": -1.9,
+    "vs": "since_2026-12-07",
+    "value": 0.96,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-07",
-  "period_code": "2026-12-07",
+  "as_of_date": "2026-12-08",
+  "period_code": "2026-12-08",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
  {
   "id": "natgas",
-  "display": "$3.30",
-  "change": "per MMBtu · ▲ 6.5% vs Nov 17",
+  "display": "$3.14",
+  "change": "per MMBtu · ▼ 4.8% vs Nov 24",
   "tone": "neutral",
   "period": "Henry Hub",
-  "asOf": "Nov 24, 2026",
+  "asOf": "Dec 1, 2026",
   "source": "EIA Henry Hub spot via FRED",
   "next": "Daily",
   "category": "energy",
-  "value": 3.3,
+  "value": 3.14,
   "unit": "usd_mmbtu",
-  "prior": 3.1,
-  "prior_label": "Nov 17 2026",
+  "prior": 3.3,
+  "prior_label": "Nov 24 2026",
   "changes": [
    {
-    "vs": "since_2026-11-17",
-    "value": 6.5,
+    "vs": "since_2026-11-24",
+    "value": -4.8,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-11-24",
-  "period_code": "2026-11-24",
+  "as_of_date": "2026-12-01",
+  "period_code": "2026-12-01",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  }

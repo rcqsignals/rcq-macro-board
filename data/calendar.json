@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "timeET": "10:00",
-  "release": "JOLTS job openings",
-  "period": "Oct 2026",
-  "moves": "Unemployment, payrolls",
-  "agency": "BLS",
-  "impact": "med",
-  "status": "Scheduled"
- },
- {
   "date": "2026-12-04",
   "timeET": "08:30",
   "release": "Employment Situation",
@@ -218,5 +208,35 @@
   "agency": "BEA",
   "impact": "high",
   "status": "Estimated"
+ },
+ {
+  "date": "2027-02-01",
+  "timeET": "14:00",
+  "release": "Senior Loan Officer Survey (SLOOS)",
+  "period": "Jan 2027 survey",
+  "moves": "Bank lending standards",
+  "agency": "Federal Reserve",
+  "impact": "high",
+  "status": "Estimated"
+ },
+ {
+  "date": "2027-02-02",
+  "timeET": "10:00",
+  "release": "JOLTS job openings",
+  "period": "Dec 2026",
+  "moves": "Unemployment, payrolls",
+  "agency": "BLS",
+  "impact": "med",
+  "status": "Estimated"
+ },
+ {
+  "date": "2027-02-05",
+  "timeET": "08:30",
+  "release": "Employment Situation",
+  "period": "Jan 2027",
+  "moves": "Unemployment, payrolls",
+  "agency": "BLS",
+  "impact": "high",
+  "status": "Scheduled"
  }
 ]
