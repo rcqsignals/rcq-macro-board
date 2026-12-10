@@ -1,11 +1,11 @@
 [
  {
   "tenor": "1M",
-  "yield_pct": 4.29
+  "yield_pct": 4.3
  },
  {
   "tenor": "3M",
-  "yield_pct": 4.37
+  "yield_pct": 4.38
  },
  {
   "tenor": "6M",
@@ -13,18 +13,18 @@
  },
  {
   "tenor": "1Y",
-  "yield_pct": 4.71
+  "yield_pct": 4.7
  },
  {
   "tenor": "2Y",
-  "yield_pct": 4.83
+  "yield_pct": 4.78
  },
  {
   "tenor": "10Y",
-  "yield_pct": 5.01
+  "yield_pct": 4.92
  },
  {
   "tenor": "30Y",
-  "yield_pct": 5.38
+  "yield_pct": 5.31
  }
 ]

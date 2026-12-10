@@ -738,5 +738,30 @@
   "series": "corepce",
   "date": "2026-10-01",
   "value": 3.3
+ },
+ {
+  "series": "ust10y",
+  "date": "2026-12-09",
+  "value": 4.92
+ },
+ {
+  "series": "hyoas",
+  "date": "2026-12-08",
+  "value": 3.6
+ },
+ {
+  "series": "dxy",
+  "date": "2026-12-09",
+  "value": 104.61
+ },
+ {
+  "series": "wti",
+  "date": "2026-12-09",
+  "value": 82.01
+ },
+ {
+  "series": "brent",
+  "date": "2026-12-09",
+  "value": 89.7
  }
 ]
