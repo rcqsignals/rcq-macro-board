@@ -60,21 +60,21 @@
  {
   "id": "ust2y",
   "display": "4.78%",
-  "change": "▼ 5 bp vs Dec 8 · ▲ 22 bp vs Oct 30 · ▲ 131 bp YTD",
+  "change": "Flat vs Dec 9 · ▲ 22 bp vs Oct 30 · ▲ 131 bp YTD",
   "tone": "warn",
   "period": "Market close",
-  "asOf": "Dec 9, 2026",
+  "asOf": "Dec 10, 2026",
   "source": "Treasury par yield (via market reports)",
   "next": "",
   "category": "rates",
   "value": 4.78,
   "unit": "pct",
-  "prior": 4.83,
-  "prior_label": "Dec 8 2026",
+  "prior": 4.78,
+  "prior_label": "Dec 9 2026",
   "changes": [
    {
-    "vs": "since_2026-12-08",
-    "value": -0.05,
+    "vs": "since_2026-12-09",
+    "value": 0.0,
     "unit": "pct_pt"
    },
    {
@@ -88,116 +88,116 @@
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-09",
-  "period_code": "2026-12-09",
+  "as_of_date": "2026-12-10",
+  "period_code": "2026-12-10",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "ust10y",
-  "display": "4.92%",
-  "change": "▼ 9 bp after Fed hike · back below 5% · ▲ 74 bp YTD",
+  "display": "4.93%",
+  "change": "▲ 1 bp vs Dec 9 · flat vs Oct 30 · ▲ 75 bp YTD",
   "tone": "bad",
   "period": "Market close",
-  "asOf": "Dec 9, 2026",
+  "asOf": "Dec 10, 2026",
   "source": "Treasury par yield (via market reports)",
   "next": "",
   "category": "rates",
-  "value": 4.92,
+  "value": 4.93,
   "unit": "pct",
-  "prior": 5.01,
-  "prior_label": "Dec 8 2026",
+  "prior": 4.92,
+  "prior_label": "Dec 9 2026",
   "changes": [
    {
-    "vs": "since_2026-12-08",
-    "value": -0.09,
+    "vs": "since_2026-12-09",
+    "value": 0.01,
     "unit": "pct_pt"
    },
    {
     "vs": "since_2026-10-30",
-    "value": -0.01,
-    "unit": "pct_pt"
-   },
-   {
-    "vs": "ytd",
-    "value": 0.74,
-    "unit": "pct_pt"
-   }
-  ],
-  "as_of_date": "2026-12-09",
-  "period_code": "2026-12-09",
-  "next_release_date": null,
-  "redistribution": "public_domain"
- },
- {
-  "id": "ust30y",
-  "display": "5.31%",
-  "change": "▼ 7 bp vs Dec 8 · flat vs Nov 30 · ▲ 47 bp YTD",
-  "tone": "warn",
-  "period": "Market close",
-  "asOf": "Dec 9, 2026",
-  "source": "Treasury par yield (via market reports)",
-  "next": "",
-  "category": "rates",
-  "value": 5.31,
-  "unit": "pct",
-  "prior": 5.38,
-  "prior_label": "Dec 8 2026",
-  "changes": [
-   {
-    "vs": "since_2026-12-08",
-    "value": -0.07,
-    "unit": "pct_pt"
-   },
-   {
-    "vs": "since_2026-11-30",
     "value": 0.0,
     "unit": "pct_pt"
    },
    {
     "vs": "ytd",
-    "value": 0.47,
+    "value": 0.75,
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-09",
-  "period_code": "2026-12-09",
+  "as_of_date": "2026-12-10",
+  "period_code": "2026-12-10",
+  "next_release_date": null,
+  "redistribution": "public_domain"
+ },
+ {
+  "id": "ust30y",
+  "display": "5.30%",
+  "change": "▼ 1 bp vs Dec 9 · ▼ 1 bp vs Nov 30 · ▲ 46 bp YTD",
+  "tone": "warn",
+  "period": "Market close",
+  "asOf": "Dec 10, 2026",
+  "source": "Treasury par yield (via market reports)",
+  "next": "",
+  "category": "rates",
+  "value": 5.3,
+  "unit": "pct",
+  "prior": 5.31,
+  "prior_label": "Dec 9 2026",
+  "changes": [
+   {
+    "vs": "since_2026-12-09",
+    "value": -0.01,
+    "unit": "pct_pt"
+   },
+   {
+    "vs": "since_2026-11-30",
+    "value": -0.01,
+    "unit": "pct_pt"
+   },
+   {
+    "vs": "ytd",
+    "value": 0.46,
+    "unit": "pct_pt"
+   }
+  ],
+  "as_of_date": "2026-12-10",
+  "period_code": "2026-12-10",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "curve10s2s",
-  "display": "+14 bp",
-  "change": "Positive · ▼ 4 bp vs Dec 8 · ▼ 5 bp vs Nov 30",
+  "display": "+15 bp",
+  "change": "Positive · ▲ 1 bp vs Dec 9 · ▼ 4 bp vs Nov 30",
   "tone": "neutral",
   "period": "10Y minus 2Y",
-  "asOf": "Dec 9, 2026",
+  "asOf": "Dec 10, 2026",
   "source": "Treasury par yields (T10Y2Y basis)",
   "next": "",
   "category": "curve",
-  "value": 14,
+  "value": 15,
   "unit": "bp",
-  "prior": 18,
-  "prior_label": "Dec 8 2026",
+  "prior": 14,
+  "prior_label": "Dec 9 2026",
   "changes": [
    {
-    "vs": "since_2026-12-08",
-    "value": -4,
+    "vs": "since_2026-12-09",
+    "value": 1,
     "unit": "bp"
    },
    {
     "vs": "since_2026-11-30",
-    "value": -5,
+    "value": -4,
     "unit": "bp"
    },
    {
     "vs": "since_2026-11-03",
-    "value": -20,
+    "value": -19,
     "unit": "bp"
    }
   ],
-  "as_of_date": "2026-12-09",
-  "period_code": "2026-12-09",
+  "as_of_date": "2026-12-10",
+  "period_code": "2026-12-10",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
@@ -512,28 +512,28 @@
  },
  {
   "id": "deficit",
-  "display": "$404B",
-  "change": "▲ $120B vs Oct FY26 · record October",
+  "display": "$587B",
+  "change": "▲ $129B (28%) vs FY26 · Nov $183B",
   "tone": "bad",
-  "period": "FY2027 YTD (Oct)",
-  "asOf": "Nov 12, 2026",
+  "period": "FY2027 YTD (Nov)",
+  "asOf": "Dec 10, 2026",
   "source": "Treasury Monthly Statement",
-  "next": "Nov MTS, ~Dec 10",
+  "next": "Jan 13 (Dec MTS, est.)",
   "category": "fiscal",
-  "value": 404.0,
+  "value": 587.0,
   "unit": "usd_bn",
-  "prior": 284.0,
-  "prior_label": "Oct FY2026 (FYTD)",
+  "prior": 458.0,
+  "prior_label": "Oct–Nov FY2026 (FYTD)",
   "changes": [
    {
     "vs": "yoy",
-    "value": 120,
+    "value": 129,
     "unit": "usd_bn"
    }
   ],
-  "as_of_date": "2026-11-12",
+  "as_of_date": "2026-12-10",
   "period_code": "FY2027",
-  "next_release_date": "2026-12-10",
+  "next_release_date": "2027-01-13",
   "redistribution": "public_domain"
  },
  {
@@ -590,53 +590,53 @@
  },
  {
   "id": "wti",
-  "display": "$82.01",
-  "change": "▼ 0.3% Dec 9 (Jan) · 2.4M bbl US crude build",
+  "display": "$81.91",
+  "change": "▼ 0.1% Dec 10 (Jan) · near 2-week low",
   "tone": "warn",
   "period": "Front-month settle",
-  "asOf": "Dec 9, 2026",
+  "asOf": "Dec 10, 2026",
   "source": "NYMEX via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 82.01,
+  "value": 81.91,
   "unit": "usd_bbl",
-  "prior": 82.29,
-  "prior_label": "Dec 8 2026 (Jan contract)",
+  "prior": 82.01,
+  "prior_label": "Dec 9 2026 (Jan contract)",
   "changes": [
    {
-    "vs": "since_2026-12-08",
-    "value": -0.34,
+    "vs": "since_2026-12-09",
+    "value": -0.12,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-09",
-  "period_code": "2026-12-09",
+  "as_of_date": "2026-12-10",
+  "period_code": "2026-12-10",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
  {
   "id": "brent",
-  "display": "$89.70",
-  "change": "▼ 1.2% Dec 9 (Feb) · lowest close in 2+ weeks",
+  "display": "$90.18",
+  "change": "▲ 0.5% Dec 10 (Feb) · back above $90",
   "tone": "warn",
   "period": "Front-month",
-  "asOf": "Dec 9, 2026",
+  "asOf": "Dec 10, 2026",
   "source": "ICE via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 89.7,
+  "value": 90.18,
   "unit": "usd_bbl",
-  "prior": 90.75,
-  "prior_label": "Dec 8 2026 (Feb contract)",
+  "prior": 89.7,
+  "prior_label": "Dec 9 2026 (Feb contract)",
   "changes": [
    {
-    "vs": "since_2026-12-08",
-    "value": -1.16,
+    "vs": "since_2026-12-09",
+    "value": 0.54,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-09",
-  "period_code": "2026-12-09",
+  "as_of_date": "2026-12-10",
+  "period_code": "2026-12-10",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
