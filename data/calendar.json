@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "timeET": "08:30",
-  "release": "Employment Situation",
-  "period": "Nov 2026",
-  "moves": "Unemployment, payrolls",
-  "agency": "BLS",
-  "impact": "high",
-  "status": "Scheduled"
- },
- {
   "date": "2026-12-09",
   "timeET": "14:00",
   "release": "FOMC rate decision + projections",
@@ -207,7 +197,7 @@
   "moves": "PCE headline, PCE core",
   "agency": "BEA",
   "impact": "high",
-  "status": "Estimated"
+  "status": "Scheduled"
  },
  {
   "date": "2027-02-01",

@@ -1,21 +1,6 @@
 [
  {
   "series": "ust10y",
-  "date": "2026-10-27",
-  "value": 4.993
- },
- {
-  "series": "ust10y",
-  "date": "2026-10-28",
-  "value": 5.045
- },
- {
-  "series": "ust10y",
-  "date": "2026-10-29",
-  "value": 4.989
- },
- {
-  "series": "ust10y",
   "date": "2026-10-30",
   "value": 4.929
  },
@@ -138,21 +123,6 @@
   "series": "ust10y",
   "date": "2026-12-08",
   "value": 5.01
- },
- {
-  "series": "hyoas",
-  "date": "2026-10-27",
-  "value": 3.18
- },
- {
-  "series": "hyoas",
-  "date": "2026-10-28",
-  "value": 3.14
- },
- {
-  "series": "hyoas",
-  "date": "2026-10-29",
-  "value": 3.26
  },
  {
   "series": "hyoas",
@@ -286,21 +256,6 @@
  },
  {
   "series": "dxy",
-  "date": "2026-10-27",
-  "value": 102.32
- },
- {
-  "series": "dxy",
-  "date": "2026-10-28",
-  "value": 102.19
- },
- {
-  "series": "dxy",
-  "date": "2026-10-29",
-  "value": 102.04
- },
- {
-  "series": "dxy",
   "date": "2026-10-30",
   "value": 101.88
  },
@@ -388,21 +343,6 @@
   "series": "dxy",
   "date": "2026-12-08",
   "value": 104.74
- },
- {
-  "series": "wti",
-  "date": "2026-10-27",
-  "value": 99.9
- },
- {
-  "series": "wti",
-  "date": "2026-10-28",
-  "value": 102.78
- },
- {
-  "series": "wti",
-  "date": "2026-10-29",
-  "value": 102.0
  },
  {
   "series": "wti",
@@ -508,21 +448,6 @@
   "series": "wti",
   "date": "2026-12-08",
   "value": 82.29
- },
- {
-  "series": "brent",
-  "date": "2026-10-27",
-  "value": 109.41
- },
- {
-  "series": "brent",
-  "date": "2026-10-28",
-  "value": 111.64
- },
- {
-  "series": "brent",
-  "date": "2026-10-29",
-  "value": 110.8
  },
  {
   "series": "brent",
@@ -753,5 +678,25 @@
   "series": "brent",
   "date": "2026-12-10",
   "value": 90.18
+ },
+ {
+  "series": "ust10y",
+  "date": "2026-12-11",
+  "value": 4.88
+ },
+ {
+  "series": "dxy",
+  "date": "2026-12-10",
+  "value": 105.75
+ },
+ {
+  "series": "wti",
+  "date": "2026-12-11",
+  "value": 77.2
+ },
+ {
+  "series": "brent",
+  "date": "2026-12-11",
+  "value": 84.77
  }
 ]
