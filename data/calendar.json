@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "timeET": "14:00",
-  "release": "FOMC rate decision + projections",
-  "period": "Dec 8–9 meeting",
-  "moves": "Federal funds rate, yields",
-  "agency": "Federal Reserve",
-  "impact": "high",
-  "status": "Scheduled"
- },
- {
   "date": "2026-12-10",
   "timeET": "08:30",
   "release": "Consumer Price Index",
@@ -227,6 +217,36 @@
   "moves": "Unemployment, payrolls",
   "agency": "BLS",
   "impact": "high",
+  "status": "Scheduled"
+ },
+ {
+  "date": "2027-02-10",
+  "timeET": "14:00",
+  "release": "Monthly Treasury Statement",
+  "period": "Jan 2027",
+  "moves": "Federal deficit",
+  "agency": "Treasury",
+  "impact": "med",
+  "status": "Estimated"
+ },
+ {
+  "date": "2027-02-11",
+  "timeET": "08:30",
+  "release": "Consumer Price Index",
+  "period": "Jan 2027",
+  "moves": "CPI headline, CPI core",
+  "agency": "BLS",
+  "impact": "high",
+  "status": "Scheduled"
+ },
+ {
+  "date": "2027-02-12",
+  "timeET": "08:30",
+  "release": "Producer Price Index",
+  "period": "Jan 2027",
+  "moves": "Inflation pipeline",
+  "agency": "BLS",
+  "impact": "med",
   "status": "Scheduled"
  }
 ]
