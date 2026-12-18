@@ -1,7 +1,7 @@
 [
  {
   "pillar": "Cost of capital",
-  "read": "High, off peak",
+  "read": "High, rising again",
   "tone": "bad"
  },
  {
@@ -31,7 +31,7 @@
  },
  {
   "pillar": "Dollar",
-  "read": "Strong, 21-mo high",
+  "read": "Strong, near high",
   "tone": "warn"
  },
  {
@@ -41,7 +41,7 @@
  },
  {
   "pillar": "Energy",
-  "read": "Volatile, off highs",
-  "tone": "neutral"
+  "read": "Rebounding on attacks",
+  "tone": "warn"
  }
 ]

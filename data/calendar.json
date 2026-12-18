@@ -1,25 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "timeET": "08:30",
-  "release": "Consumer Price Index",
-  "period": "Nov 2026",
-  "moves": "CPI headline, CPI core",
-  "agency": "BLS",
-  "impact": "high",
-  "status": "Scheduled"
- },
- {
-  "date": "2026-12-10",
-  "timeET": "14:00",
-  "release": "Monthly Treasury Statement",
-  "period": "Nov 2026",
-  "moves": "Federal deficit",
-  "agency": "Treasury",
-  "impact": "med",
-  "status": "Scheduled"
- },
- {
   "date": "2026-12-15",
   "timeET": "08:30",
   "release": "Producer Price Index",
