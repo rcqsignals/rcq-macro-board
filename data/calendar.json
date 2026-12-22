@@ -107,7 +107,7 @@
   "moves": "Federal deficit",
   "agency": "Treasury",
   "impact": "med",
-  "status": "Estimated"
+  "status": "Scheduled"
  },
  {
   "date": "2027-01-14",
@@ -228,5 +228,25 @@
   "agency": "BLS",
   "impact": "med",
   "status": "Scheduled"
+ },
+ {
+  "date": "2027-02-17",
+  "timeET": "08:30",
+  "release": "Retail sales, advance",
+  "period": "Jan 2027",
+  "moves": "Growth",
+  "agency": "Census",
+  "impact": "med",
+  "status": "Estimated"
+ },
+ {
+  "date": "2027-02-17",
+  "timeET": "14:00",
+  "release": "FOMC minutes",
+  "period": "Jan 26–27 meeting",
+  "moves": "Federal funds rate",
+  "agency": "Federal Reserve",
+  "impact": "med",
+  "status": "Estimated"
  }
 ]
