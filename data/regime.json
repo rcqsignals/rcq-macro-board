@@ -6,12 +6,12 @@
  },
  {
   "pillar": "Inflation",
-  "read": "Sticky near 3.7%",
+  "read": "Core 3.4%, rising",
   "tone": "bad"
  },
  {
   "pillar": "Growth",
-  "read": "Strong, revised up",
+  "read": "Strong, 4.3% Q3",
   "tone": "good"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "pillar": "Liquidity",
-  "read": "Nominal up, real flat",
+  "read": "Growing modestly",
   "tone": "warn"
  },
  {
@@ -41,7 +41,7 @@
  },
  {
   "pillar": "Energy",
-  "read": "Firm, Brent $91",
+  "read": "Rising, Brent $94",
   "tone": "warn"
  }
 ]

@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "timeET": "08:30",
-  "release": "Producer Price Index",
-  "period": "Nov 2026",
-  "moves": "Inflation pipeline",
-  "agency": "BLS",
-  "impact": "med",
-  "status": "Scheduled"
- },
- {
   "date": "2026-12-16",
   "timeET": "08:30",
   "release": "Retail sales, advance",
@@ -187,7 +177,7 @@
   "moves": "Unemployment, payrolls",
   "agency": "BLS",
   "impact": "med",
-  "status": "Estimated"
+  "status": "Scheduled"
  },
  {
   "date": "2027-02-05",
@@ -247,6 +237,26 @@
   "moves": "Federal funds rate",
   "agency": "Federal Reserve",
   "impact": "med",
-  "status": "Estimated"
+  "status": "Scheduled"
+ },
+ {
+  "date": "2027-02-25",
+  "timeET": "08:30",
+  "release": "GDP, second estimate",
+  "period": "Q4 2026",
+  "moves": "Real GDP growth",
+  "agency": "BEA",
+  "impact": "high",
+  "status": "Scheduled"
+ },
+ {
+  "date": "2027-02-25",
+  "timeET": "08:30",
+  "release": "Personal Income & Outlays",
+  "period": "Jan 2027",
+  "moves": "PCE headline, PCE core",
+  "agency": "BEA",
+  "impact": "high",
+  "status": "Scheduled"
  }
 ]

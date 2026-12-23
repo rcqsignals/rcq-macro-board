@@ -7,7 +7,7 @@
   "period": "Target range",
   "asOf": "Dec 9, 2026",
   "source": "FOMC statement",
-  "next": "Jan 27 FOMC (hike ~82% priced, Dec 21)",
+  "next": "Jan 27 FOMC (hike ~83% priced, Dec 22)",
   "category": "rates",
   "value": {
    "lower": 4.0,
@@ -37,7 +37,7 @@
   "change": "▲ 25 bp vs Dec 9 · moved up with Dec 10 hike",
   "tone": "bad",
   "period": "Effective",
-  "asOf": "Dec 18, 2026",
+  "asOf": "Dec 21, 2026",
   "source": "NY Fed EFFR via FRED",
   "next": "",
   "category": "rates",
@@ -52,69 +52,69 @@
     "unit": "bp"
    }
   ],
-  "as_of_date": "2026-12-18",
-  "period_code": "2026-12-18",
-  "next_release_date": null,
-  "redistribution": "public_domain"
- },
- {
-  "id": "ust2y",
-  "display": "4.86%",
-  "change": "▲ 5 bp vs Dec 18 · ▲ 30 bp vs Oct 30 · ▲ 139 bp YTD",
-  "tone": "warn",
-  "period": "Market close",
-  "asOf": "Dec 21, 2026",
-  "source": "Treasury par yield (via market reports)",
-  "next": "",
-  "category": "rates",
-  "value": 4.86,
-  "unit": "pct",
-  "prior": 4.81,
-  "prior_label": "Dec 18 2026",
-  "changes": [
-   {
-    "vs": "since_2026-12-18",
-    "value": 0.05,
-    "unit": "pct_pt"
-   },
-   {
-    "vs": "since_2026-10-30",
-    "value": 0.3,
-    "unit": "pct_pt"
-   },
-   {
-    "vs": "ytd",
-    "value": 1.39,
-    "unit": "pct_pt"
-   }
-  ],
   "as_of_date": "2026-12-21",
   "period_code": "2026-12-21",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
+  "id": "ust2y",
+  "display": "4.85%",
+  "change": "▼ 1 bp vs Dec 21 · ▲ 22 bp vs Nov 20 · ▲ 138 bp YTD",
+  "tone": "warn",
+  "period": "Market close",
+  "asOf": "Dec 22, 2026",
+  "source": "Treasury par yield (via market reports)",
+  "next": "",
+  "category": "rates",
+  "value": 4.85,
+  "unit": "pct",
+  "prior": 4.86,
+  "prior_label": "Dec 21 2026",
+  "changes": [
+   {
+    "vs": "since_2026-12-21",
+    "value": -0.01,
+    "unit": "pct_pt"
+   },
+   {
+    "vs": "since_2026-11-20",
+    "value": 0.22,
+    "unit": "pct_pt"
+   },
+   {
+    "vs": "ytd",
+    "value": 1.38,
+    "unit": "pct_pt"
+   }
+  ],
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-12-22",
+  "next_release_date": null,
+  "redistribution": "public_domain"
+ },
+ {
   "id": "ust10y",
   "display": "5.02%",
-  "change": "▲ 4 bp vs Dec 18 · ▲ 10 bp vs Nov 20 · ▲ 84 bp YTD",
+  "change": "Flat vs Dec 21 · ▲ 10 bp vs Nov 23 · ▲ 84 bp YTD",
   "tone": "bad",
   "period": "Market close",
-  "asOf": "Dec 21, 2026",
+  "asOf": "Dec 22, 2026",
   "source": "Treasury par yield (via market reports)",
   "next": "",
   "category": "rates",
   "value": 5.02,
   "unit": "pct",
-  "prior": 4.98,
-  "prior_label": "Dec 18 2026",
+  "prior": 5.02,
+  "prior_label": "Dec 21 2026",
   "changes": [
    {
-    "vs": "since_2026-12-18",
-    "value": 0.04,
+    "vs": "since_2026-12-21",
+    "value": 0,
     "unit": "pct_pt"
    },
    {
-    "vs": "since_2026-11-20",
+    "vs": "since_2026-11-23",
     "value": 0.1,
     "unit": "pct_pt"
    },
@@ -124,29 +124,29 @@
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-21",
-  "period_code": "2026-12-21",
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-12-22",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "ust30y",
   "display": "5.41%",
-  "change": "▲ 4 bp vs Dec 18 · ▲ 10 bp vs Nov 30 · ▲ 57 bp YTD",
+  "change": "Flat vs Dec 21 · ▲ 10 bp vs Nov 30 · ▲ 57 bp YTD",
   "tone": "warn",
   "period": "Market close",
-  "asOf": "Dec 21, 2026",
+  "asOf": "Dec 22, 2026",
   "source": "Treasury par yield (via market reports)",
   "next": "",
   "category": "rates",
   "value": 5.41,
   "unit": "pct",
-  "prior": 5.37,
-  "prior_label": "Dec 18 2026",
+  "prior": 5.41,
+  "prior_label": "Dec 21 2026",
   "changes": [
    {
-    "vs": "since_2026-12-18",
-    "value": 0.04,
+    "vs": "since_2026-12-21",
+    "value": 0,
     "unit": "pct_pt"
    },
    {
@@ -160,44 +160,44 @@
     "unit": "pct_pt"
    }
   ],
-  "as_of_date": "2026-12-21",
-  "period_code": "2026-12-21",
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-12-22",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "curve10s2s",
-  "display": "+16 bp",
-  "change": "Positive · ▼ 1 bp vs Dec 18 · ▼ 3 bp vs Nov 30",
+  "display": "+17 bp",
+  "change": "Positive · ▲ 1 bp vs Dec 21 · ▼ 2 bp vs Nov 30",
   "tone": "neutral",
   "period": "10Y minus 2Y",
-  "asOf": "Dec 21, 2026",
+  "asOf": "Dec 22, 2026",
   "source": "Treasury par yields (T10Y2Y basis)",
   "next": "",
   "category": "curve",
-  "value": 16,
+  "value": 17,
   "unit": "bp",
-  "prior": 17,
-  "prior_label": "Dec 18 2026",
+  "prior": 16,
+  "prior_label": "Dec 21 2026",
   "changes": [
    {
-    "vs": "since_2026-12-18",
-    "value": -1,
+    "vs": "since_2026-12-21",
+    "value": 1,
     "unit": "bp"
    },
    {
     "vs": "since_2026-11-30",
-    "value": -3,
+    "value": -2,
     "unit": "bp"
    },
    {
     "vs": "since_2026-11-03",
-    "value": -18,
+    "value": -17,
     "unit": "bp"
    }
   ],
-  "as_of_date": "2026-12-21",
-  "period_code": "2026-12-21",
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-12-22",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
@@ -256,99 +256,99 @@
  {
   "id": "pce",
   "display": "3.8%",
-  "change": "▲ from 3.6% in Sep · +0.3% m/m · in line",
+  "change": "▼ from 3.9% in Oct (rev.) · +0.1% m/m",
   "tone": "bad",
-  "period": "Oct, y/y",
-  "asOf": "Nov 25, 2026",
+  "period": "Nov, y/y",
+  "asOf": "Dec 23, 2026",
   "source": "BEA Personal Income & Outlays",
-  "next": "Dec 23",
+  "next": "Jan 28 (Dec data)",
   "category": "inflation",
   "value": 3.8,
   "unit": "pct_yoy",
-  "prior": 3.6,
-  "prior_label": "Sep 2026 (as first reported)",
+  "prior": 3.9,
+  "prior_label": "Oct 2026 (revised)",
   "changes": [
    {
     "vs": "mom",
-    "value": 0.3,
+    "value": 0.1,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-11-25",
-  "period_code": "2026-10",
-  "next_release_date": "2026-12-23",
+  "as_of_date": "2026-12-23",
+  "period_code": "2026-11",
+  "next_release_date": "2027-01-28",
   "redistribution": "public_domain"
  },
  {
   "id": "corepce",
-  "display": "3.3%",
-  "change": "▲ from 3.1% in Sep · above 3.2% est. · target 2%",
+  "display": "3.4%",
+  "change": "▲ from 3.3% in Oct · +0.2% m/m · highest since 2023",
   "tone": "bad",
-  "period": "Oct, y/y",
-  "asOf": "Nov 25, 2026",
+  "period": "Nov, y/y",
+  "asOf": "Dec 23, 2026",
   "source": "BEA Personal Income & Outlays",
-  "next": "Dec 23",
+  "next": "Jan 28 (Dec data)",
   "category": "inflation",
-  "value": 3.3,
+  "value": 3.4,
   "unit": "pct_yoy",
-  "prior": 3.1,
-  "prior_label": "Sep 2026",
+  "prior": 3.3,
+  "prior_label": "Oct 2026",
   "changes": [
    {
     "vs": "mom",
-    "value": 0.3,
+    "value": 0.2,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-11-25",
-  "period_code": "2026-10",
-  "next_release_date": "2026-12-23",
+  "as_of_date": "2026-12-23",
+  "period_code": "2026-11",
+  "next_release_date": "2027-01-28",
   "redistribution": "public_domain"
  },
  {
   "id": "m2",
-  "display": "$23.53T",
-  "change": "▲ 0.5% m/m · real M2 ▲ ~0.2% m/m (vs PCE)",
+  "display": "$23.62T",
+  "change": "▲ 0.4% m/m · real M2 ▲ ~0.3% m/m (vs PCE)",
   "tone": "warn",
-  "period": "Oct, SA",
-  "asOf": "Nov 24, 2026",
+  "period": "Nov, SA",
+  "asOf": "Dec 22, 2026",
   "source": "Fed H.6 via FRED M2SL",
-  "next": "Dec 22",
+  "next": "Jan 26 (Dec data)",
   "category": "liquidity",
-  "value": 23532.8,
+  "value": 23623.4,
   "unit": "usd_bn",
-  "prior": 23413.9,
-  "prior_label": "Sep 2026",
+  "prior": 23532.1,
+  "prior_label": "Oct 2026 (revised)",
   "changes": [
    {
     "vs": "mom",
-    "value": 0.51,
+    "value": 0.39,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-11-24",
-  "period_code": "2026-10",
-  "next_release_date": "2026-12-22",
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-11",
+  "next_release_date": "2027-01-26",
   "redistribution": "public_domain"
  },
  {
   "id": "gdp",
   "display": "4.3%",
-  "change": "▲ revised from 3.4% advance · Q2 2.2%",
+  "change": "Unrevised from 2nd est. · ▲ from 2.2% in Q2",
   "tone": "good",
   "period": "Q3, SAAR",
-  "asOf": "Nov 25, 2026",
-  "source": "BEA GDP second estimate",
-  "next": "Dec 23 (3rd est.)",
+  "asOf": "Dec 23, 2026",
+  "source": "BEA GDP third estimate",
+  "next": "Jan 28 (Q4 advance)",
   "category": "growth",
   "value": 4.3,
   "unit": "pct_saar",
   "prior": 2.2,
   "prior_label": "Q2 2026",
   "changes": [],
-  "as_of_date": "2026-11-25",
+  "as_of_date": "2026-12-23",
   "period_code": "2026-Q3",
-  "next_release_date": "2026-12-23",
+  "next_release_date": "2027-01-28",
   "redistribution": "public_domain"
  },
  {
@@ -399,68 +399,68 @@
  },
  {
   "id": "hyoas",
-  "display": "365 bp",
-  "change": "▼ 6 bp vs Dec 17 · off Dec 15 peak of 391 bp",
+  "display": "357 bp",
+  "change": "▼ 8 bp vs Dec 18 · off Dec 15 peak of 391 bp",
   "tone": "warn",
   "period": "HY option-adj. spread",
-  "asOf": "Dec 18, 2026",
+  "asOf": "Dec 21, 2026",
   "source": "ICE BofA via FRED",
   "next": "Daily",
   "category": "credit",
-  "value": 365,
+  "value": 357,
   "unit": "bp",
-  "prior": 371,
-  "prior_label": "Dec 17 2026",
+  "prior": 365,
+  "prior_label": "Dec 18 2026",
   "changes": [
    {
-    "vs": "since_2026-12-17",
-    "value": -6,
+    "vs": "since_2026-12-18",
+    "value": -8,
     "unit": "bp"
    },
    {
     "vs": "since_2026-12-15",
-    "value": -26,
+    "value": -34,
     "unit": "bp"
    },
    {
     "vs": "since_2026-11-30",
-    "value": 5,
+    "value": -3,
     "unit": "bp"
    }
   ],
-  "as_of_date": "2026-12-18",
-  "period_code": "2026-12-18",
+  "as_of_date": "2026-12-21",
+  "period_code": "2026-12-21",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
  {
   "id": "igoas",
-  "display": "97 bp",
-  "change": "▼ 2 bp vs Dec 17 · ▲ 1 bp vs Nov 30",
+  "display": "96 bp",
+  "change": "▼ 1 bp vs Dec 18 · flat vs Nov 30",
   "tone": "warn",
   "period": "IG option-adj. spread",
-  "asOf": "Dec 18, 2026",
+  "asOf": "Dec 21, 2026",
   "source": "ICE BofA via FRED",
   "next": "Daily",
   "category": "credit",
-  "value": 97,
+  "value": 96,
   "unit": "bp",
-  "prior": 99,
-  "prior_label": "Dec 17 2026",
+  "prior": 97,
+  "prior_label": "Dec 18 2026",
   "changes": [
    {
-    "vs": "since_2026-12-17",
-    "value": -2,
+    "vs": "since_2026-12-18",
+    "value": -1,
     "unit": "bp"
    },
    {
     "vs": "since_2026-11-30",
-    "value": 1,
+    "value": 0,
     "unit": "bp"
    }
   ],
-  "as_of_date": "2026-12-18",
-  "period_code": "2026-12-18",
+  "as_of_date": "2026-12-21",
+  "period_code": "2026-12-21",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
@@ -486,32 +486,32 @@
  },
  {
   "id": "dxy",
-  "display": "106.21",
-  "change": "▼ 0.1% vs Dec 18 · near 21-mo high",
+  "display": "106.11",
+  "change": "▼ 0.1% vs Dec 21 · near 21-mo high",
   "tone": "warn",
   "period": "ICE close",
-  "asOf": "Dec 21, 2026",
+  "asOf": "Dec 22, 2026",
   "source": "Late NY close (approx., market reports)",
   "next": "Daily",
   "category": "dollar",
-  "value": 106.21,
+  "value": 106.11,
   "unit": "index",
-  "prior": 106.29,
-  "prior_label": "Dec 18 2026",
+  "prior": 106.21,
+  "prior_label": "Dec 21 2026",
   "changes": [
    {
-    "vs": "since_2026-12-18",
-    "value": -0.08,
+    "vs": "since_2026-12-21",
+    "value": -0.09,
     "unit": "pct"
    },
    {
     "vs": "since_2026-11-20",
-    "value": 2.28,
+    "value": 2.18,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-21",
-  "period_code": "2026-12-21",
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-12-22",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
@@ -544,114 +544,114 @@
  {
   "id": "debtpublic",
   "display": "$33.1T",
-  "change": "▲ $662B since FY26 end",
+  "change": "▲ $663B since FY26 end",
   "tone": "bad",
   "period": "Held by public, daily",
-  "asOf": "Dec 18, 2026",
+  "asOf": "Dec 21, 2026",
   "source": "Treasury Debt to the Penny",
   "next": "Daily",
   "category": "fiscal",
-  "value": 33077.4,
+  "value": 33078.2,
   "unit": "usd_bn",
   "prior": 32415.0,
   "prior_label": "Sep 30 2026 (FY26 end)",
   "changes": [
    {
     "vs": "since_2026-09-30",
-    "value": 662.4,
+    "value": 663.2,
     "unit": "usd_bn"
    }
   ],
-  "as_of_date": "2026-12-18",
-  "period_code": "2026-12-18",
+  "as_of_date": "2026-12-21",
+  "period_code": "2026-12-21",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "grossdebt",
-  "display": "$40.86T",
-  "change": "▲ $687B since FY26 end · net interest >$1T/yr",
+  "display": "$40.87T",
+  "change": "▲ $695B since FY26 end · net interest >$1T/yr",
   "tone": "bad",
   "period": "Gross, Debt to the Penny",
-  "asOf": "Dec 18, 2026",
+  "asOf": "Dec 21, 2026",
   "source": "Treasury Debt to the Penny",
   "next": "Daily",
   "category": "fiscal",
-  "value": 40858.7,
+  "value": 40866.8,
   "unit": "usd_bn",
   "prior": 40171.8,
   "prior_label": "Sep 30 2026 (FY26 end)",
   "changes": [
    {
     "vs": "since_2026-09-30",
-    "value": 686.9,
+    "value": 695.0,
     "unit": "usd_bn"
    }
   ],
-  "as_of_date": "2026-12-18",
-  "period_code": "2026-12-18",
+  "as_of_date": "2026-12-21",
+  "period_code": "2026-12-21",
   "next_release_date": null,
   "redistribution": "public_domain"
  },
  {
   "id": "wti",
-  "display": "$81.94",
-  "change": "▲ 0.8% Dec 21 (Jan, expired) · Feb $81.64",
+  "display": "$84.34",
+  "change": "▲ 3.3% Dec 22 (Feb) · ▲ 10.9% vs Dec 15",
   "tone": "warn",
   "period": "Front-month settle",
-  "asOf": "Dec 21, 2026",
+  "asOf": "Dec 22, 2026",
   "source": "NYMEX via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 81.94,
+  "value": 84.34,
   "unit": "usd_bbl",
-  "prior": 81.25,
-  "prior_label": "Dec 18 2026 (Jan contract)",
+  "prior": 81.67,
+  "prior_label": "Dec 21 2026 (Feb contract)",
   "changes": [
    {
-    "vs": "since_2026-12-18",
-    "value": 0.85,
+    "vs": "since_2026-12-21",
+    "value": 3.27,
     "unit": "pct"
    },
    {
     "vs": "1w",
-    "value": 5.7,
+    "value": 10.86,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-21",
-  "period_code": "2026-12-21",
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-12-22",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },
  {
   "id": "brent",
-  "display": "$90.61",
-  "change": "▲ 0.7% Dec 21 (Feb) · ▲ 6.9% vs Dec 14",
+  "display": "$93.90",
+  "change": "▲ 3.6% Dec 22 (Feb) · ▲ 12.9% vs Dec 15",
   "tone": "warn",
   "period": "Front-month",
-  "asOf": "Dec 21, 2026",
+  "asOf": "Dec 22, 2026",
   "source": "ICE via market reports",
   "next": "Daily",
   "category": "energy",
-  "value": 90.61,
+  "value": 93.9,
   "unit": "usd_bbl",
-  "prior": 90.01,
-  "prior_label": "Dec 18 2026 (Feb contract)",
+  "prior": 90.61,
+  "prior_label": "Dec 21 2026 (Feb contract)",
   "changes": [
    {
-    "vs": "since_2026-12-18",
-    "value": 0.67,
+    "vs": "since_2026-12-21",
+    "value": 3.63,
     "unit": "pct"
    },
    {
     "vs": "1w",
-    "value": 6.88,
+    "value": 12.9,
     "unit": "pct"
    }
   ],
-  "as_of_date": "2026-12-21",
-  "period_code": "2026-12-21",
+  "as_of_date": "2026-12-22",
+  "period_code": "2026-12-22",
   "next_release_date": null,
   "redistribution": "licensed_restricted"
  },

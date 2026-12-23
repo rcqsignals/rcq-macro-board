@@ -130,6 +130,11 @@
   "value": 5.02
  },
  {
+  "series": "ust10y",
+  "date": "2026-12-22",
+  "value": 5.02
+ },
+ {
   "series": "hyoas",
   "date": "2026-11-09",
   "value": 3.34
@@ -275,6 +280,11 @@
   "value": 3.65
  },
  {
+  "series": "hyoas",
+  "date": "2026-12-21",
+  "value": 3.57
+ },
+ {
   "series": "dxy",
   "date": "2026-11-13",
   "value": 103.41
@@ -383,6 +393,11 @@
   "series": "dxy",
   "date": "2026-12-21",
   "value": 106.21
+ },
+ {
+  "series": "dxy",
+  "date": "2026-12-22",
+  "value": 106.11
  },
  {
   "series": "wti",
@@ -518,6 +533,11 @@
   "series": "wti",
   "date": "2026-12-21",
   "value": 81.94
+ },
+ {
+  "series": "wti",
+  "date": "2026-12-22",
+  "value": 84.34
  },
  {
   "series": "brent",
@@ -660,6 +680,11 @@
   "value": 90.61
  },
  {
+  "series": "brent",
+  "date": "2026-12-22",
+  "value": 93.9
+ },
+ {
   "series": "m2",
   "date": "2026-05-01",
   "value": 22980.9
@@ -687,7 +712,12 @@
  {
   "series": "m2",
   "date": "2026-10-01",
-  "value": 23532.8
+  "value": 23532.1
+ },
+ {
+  "series": "m2",
+  "date": "2026-11-01",
+  "value": 23623.4
  },
  {
   "series": "gdp",
@@ -733,5 +763,10 @@
   "series": "corepce",
   "date": "2026-10-01",
   "value": 3.3
+ },
+ {
+  "series": "corepce",
+  "date": "2026-11-01",
+  "value": 3.4
  }
 ]
