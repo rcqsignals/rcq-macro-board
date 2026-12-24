@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "timeET": "08:30",
-  "release": "Retail sales, advance",
-  "period": "Nov 2026",
-  "moves": "Growth",
-  "agency": "Census",
-  "impact": "med",
-  "status": "Scheduled"
- },
- {
   "date": "2026-12-22",
   "timeET": "13:00",
   "release": "H.6 Money Stock",
@@ -127,7 +117,7 @@
   "moves": "M2 money supply",
   "agency": "Federal Reserve",
   "impact": "med",
-  "status": "Estimated"
+  "status": "Scheduled"
  },
  {
   "date": "2027-01-27",
@@ -227,7 +217,7 @@
   "moves": "Growth",
   "agency": "Census",
   "impact": "med",
-  "status": "Estimated"
+  "status": "Scheduled"
  },
  {
   "date": "2027-02-17",
@@ -238,6 +228,16 @@
   "agency": "Federal Reserve",
   "impact": "med",
   "status": "Scheduled"
+ },
+ {
+  "date": "2027-02-23",
+  "timeET": "13:00",
+  "release": "H.6 Money Stock",
+  "period": "Jan 2027",
+  "moves": "M2 money supply",
+  "agency": "Federal Reserve",
+  "impact": "med",
+  "status": "Estimated"
  },
  {
   "date": "2027-02-25",
