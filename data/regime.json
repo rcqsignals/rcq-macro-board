@@ -41,7 +41,7 @@
  },
  {
   "pillar": "Energy",
-  "read": "Volatile, Brent $91",
+  "read": "Volatile, Brent $90",
   "tone": "warn"
  }
 ]
