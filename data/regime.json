@@ -1,7 +1,7 @@
 [
  {
   "pillar": "Cost of capital",
-  "read": "High, rising again",
+  "read": "High, hikes likely",
   "tone": "bad"
  },
  {
@@ -31,7 +31,7 @@
  },
  {
   "pillar": "Dollar",
-  "read": "Strong, near high",
+  "read": "Strong, new high",
   "tone": "warn"
  },
  {
@@ -41,7 +41,7 @@
  },
  {
   "pillar": "Energy",
-  "read": "Volatile, Brent $89",
+  "read": "Easing, Brent $87",
   "tone": "warn"
  }
 ]
